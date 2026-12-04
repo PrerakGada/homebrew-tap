@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "screenroll" do
-  version "0.1.4"
-  sha256 "6c162e1720e95b01f357d6adc77eeb9982afb93f2115fcc456e6695f20919813"
+  version "0.1.5"
+  sha256 "de462ba7211e598c01948ac2a41a4592410d0163cfb033f4c94579fefd7b7316"
 
   url "https://github.com/PrerakGada/screenroll-releases/releases/download/v#{version}/Screenroll-#{version}.zip"
   name "Screenroll"
@@ -18,6 +18,7 @@ cask "screenroll" do
     end
   end
 
+  auto_updates true
   depends_on arch: :arm64
   # A symbol means "this release or newer" (macOS 26 Tahoe and later).
   depends_on macos: :tahoe

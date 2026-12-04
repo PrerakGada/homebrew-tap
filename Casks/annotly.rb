@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "annotly" do
-  version "0.1.1"
-  sha256 "bad5f5233dde7ef6cedef05a97ced2b6589061df799b717a5c46bb75c2df6adb"
+  version "0.1.2"
+  sha256 "460d61860b043c86f3a088e910b681cd68daaf4b6d64da2fb788d91ed76665fa"
 
   url "https://github.com/PrerakGada/annotly-releases/releases/download/v#{version}/Annotly-#{version}.zip"
   name "Annotly"
@@ -18,6 +18,8 @@ cask "annotly" do
     end
   end
 
+  # The app updates itself (Sparkle); `brew upgrade` leaves it alone unless --greedy, so the two never fight.
+  auto_updates true
   depends_on arch: :arm64
   # A symbol means "this release or newer" (macOS 26 Tahoe and later).
   depends_on macos: :tahoe

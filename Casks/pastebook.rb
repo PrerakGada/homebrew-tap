@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "pastebook" do
-  version "0.1.2"
-  sha256 "277540d5c57c80a9549c0c3f7b87d6937fa640f487f7c6063815eb80c881e066"
+  version "0.1.3"
+  sha256 "8545de7034574c318edb09bdd2e934d2a216bfd6b7514eaf728ed6ffc2fcae9b"
 
   url "https://github.com/PrerakGada/pastebook-releases/releases/download/v#{version}/Pastebook-#{version}.zip"
   name "Pastebook"
@@ -18,6 +18,7 @@ cask "pastebook" do
     end
   end
 
+  auto_updates true
   depends_on arch: :arm64
   # A symbol means "this release or newer" (macOS 26 Tahoe and later).
   depends_on macos: :tahoe
