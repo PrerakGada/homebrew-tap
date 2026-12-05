@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "menusprite" do
-  version "0.6.3,24"
-  sha256 "7c23097daddd606a9325895002bbe275684f9dcf508cfa91f873240a9125cede"
+  version "0.6.4,25"
+  sha256 "30a75bf96b626b052aa65f5a515397418b24823f7c0defa04d5878a403660420"
 
   url "https://github.com/PrerakGada/menusprite-releases/releases/download/v#{version.csv.first}-preview.1/MenuSprite-#{version.csv.first}-preview.1-arm64.zip"
   name "MenuSprite"
