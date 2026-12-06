@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "tapdeck" do
-  version "0.1.0"
-  sha256 "6339723058c9698d025cba8732be98f9acda73f0b496baf54282209a7979a917"
+  version "0.2.0"
+  sha256 "09bbb9a3637132428c9722a4ecae265f9efbca6893d8f1fd9cad394205ef87fd"
 
   url "https://github.com/PrerakGada/tapdeck-releases/releases/download/v#{version}/Tapdeck-#{version}.dmg"
   name "Tapdeck"
