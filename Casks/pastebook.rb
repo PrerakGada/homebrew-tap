@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "pastebook" do
-  version "0.1.3"
-  sha256 "8545de7034574c318edb09bdd2e934d2a216bfd6b7514eaf728ed6ffc2fcae9b"
+  version "0.1.4"
+  sha256 "729c0b68c5f422cebe7bedb5e6fd07efaa5060718ce4a2c4b4c95f9b75da114e"
 
   url "https://github.com/PrerakGada/pastebook-releases/releases/download/v#{version}/Pastebook-#{version}.zip"
   name "Pastebook"
