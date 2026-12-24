@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "macsweep" do
-  version "0.1.2"
-  sha256 "981f9a1b4e62549756d583293f79cd6347cbbbc7706ce22aea021b9802913ebe"
+  version "0.1.3"
+  sha256 "5a405aee7af10faac988d6afef2b9ae2afb3df182b13193f755df69e4bfcf88c"
 
   url "https://github.com/PrerakGada/macsweep-releases/releases/download/v#{version}/MacSweep-#{version}.zip"
   name "MacSweep"
